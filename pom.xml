@@ -41,11 +41,11 @@
     <lombok.version>1.18.36</lombok.version>
     <!--    <maven-enforcer-plugin.version>3.5.0</maven-enforcer-plugin.version>-->
     <checkstyle.version>14.5.0</checkstyle.version>    <!-- 10.21.4 -->
-    <!--    <maven-surefire-plugin.version>3.5.2</maven-surefire-plugin.version>-->
+    <maven-surefire-plugin.version>3.5.2</maven-surefire-plugin.version>
     <bug-pattern-plugin.version>1.5.0</bug-pattern-plugin.version>
     <maven-flatten-plugin.version>1.6.0</maven-flatten-plugin.version>
     <maven-eclipse-plugin.version>2.10</maven-eclipse-plugin.version>
-    <!--    <maven-jandex-plugin.version>1.2.3</maven-jandex-plugin.version>-->
+    <maven-jandex-plugin.version>1.2.3</maven-jandex-plugin.version>
   </properties>
   <build>
     <pluginManagement>

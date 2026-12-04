@@ -11,11 +11,11 @@
   <version>1.0.1</version>
   <packaging>pom</packaging>
   <name>core</name>
+  <modules>
+    <module>base</module>
 
 
-
-
-
+  </modules>
   <dependencyManagement>
     <dependencies>
       <dependency>

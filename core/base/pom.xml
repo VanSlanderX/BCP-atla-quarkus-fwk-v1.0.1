@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd" xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <modelVersion>4.0.0</modelVersion>
+  <parent>
+    <groupId>com.bcp.atla.fwk</groupId>
+    <artifactId>core</artifactId>
+    <version>1.0.1</version>
+  </parent>
+  <artifactId>base</artifactId>
+  <version>1.0.1</version>
+  <name>base</name>
+  <properties>
+    <sonar.exclusion>**/base/HttpHeadersProperties.java</sonar.exclusion>
+  </properties>
+  <dependencies>
+    <dependency>    <!-- Anotaciones para analisis estatico -->
+      <groupId>com.github.spotbugs</groupId>
+      <artifactId>spotbugs-annotations</artifactId>
+    </dependency>
+    <dependency>    <!-- Validacion de datos (@NotNull, @Size, etc) -->
+      <groupId>io.quarkus</groupId>
+      <artifactId>quarkus-hibernate-validator</artifactId>
+    </dependency>
+    <dependency>    <!-- Configuracion mediante application.yml-->
+      <groupId>io.quarkus</groupId>
+      <artifactId>quarkus-config-yaml</artifactId>
+    </dependency>
+    <dependency>    <!-- Generacion automatica de getters, setters, builders, etc -->
+      <groupId>org.projectlombok</groupId>
+      <artifactId>lombok</artifactId>
+    </dependency>
+    <dependency>    <!-- Endpoints de salud (/q/health) -->
+      <groupId>io.quarkus</groupId>
+      <artifactId>quarkus-smallrye-health</artifactId>
+    </dependency>
+    <dependency>    <!-- Carga configuracion desde Kubernetes -->
+      <groupId>io.quarkus</groupId>
+      <artifactId>quarkus-kubernetes-config</artifactId>
+    </dependency>
+    <dependency>    <!-- Manipulacion de bytecode-->
+      <groupId>org.ow2.asm</groupId>
+      <artifactId>asm</artifactId>
+    </dependency>
+  </dependencies>
+  <build>
+    <plugins>
+      <plugin>
+        <groupId>org.jboss.jandex</groupId>
+        <artifactId>jandex-maven-plugin</artifactId>
+      </plugin>
+    </plugins>
+  </build>
+</project>

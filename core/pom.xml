@@ -14,7 +14,7 @@
   <modules>
     <module>base</module>
     <module>error</module>
-
+    <module>security</module>
   </modules>
   <dependencyManagement>
     <dependencies>

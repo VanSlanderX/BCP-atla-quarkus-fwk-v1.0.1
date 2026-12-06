@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd" xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <modelVersion>4.0.0</modelVersion>
+  <parent>
+    <groupId>com.bcp.atla.fwk</groupId>
+    <artifactId>core</artifactId>
+    <version>1.0.1</version>
+  </parent>
+  <artifactId>security</artifactId>
+  <version>1.0.1</version>
+  <name>security</name>
+  <dependencies>
+    <dependency>
+      <groupId>com.bcp.atla.fwk</groupId>
+      <artifactId>base</artifactId>     <!--BORRAR--><version>1.0.1</version><!--BORRAR-->
+      <exclusions>
+        <exclusion>
+          <groupId>io.quarkus</groupId>
+          <artifactId>quarkus-smallrye-health</artifactId>
+        </exclusion>
+      </exclusions>
+    </dependency>
+    <dependency>
+      <groupId>com.bcp.atla.fwk</groupId>
+      <artifactId>error</artifactId>     <!--BORRAR--><version>1.0.1</version><!--BORRAR-->
+    </dependency>
+<!--    <dependency>-->
+<!--      <groupId>com.bcp.atla.fwk</groupId>-->
+<!--      <artifactId>web-server</artifactId>-->
+<!--      <scope>test</scope>-->
+<!--    </dependency>-->
+<!--    <dependency>-->
+<!--      <groupId>com.bcp.atla.fwk</groupId>-->
+<!--      <artifactId>test</artifactId>-->
+<!--      <scope>test</scope>-->
+<!--    </dependency>-->
+    <dependency>
+      <groupId>org.apache.commons</groupId>
+      <artifactId>commons-lang3</artifactId>
+    </dependency>
+    <dependency>
+      <groupId>jakarta.json.bind</groupId>
+      <artifactId>jakarta.json.bind-api</artifactId>
+    </dependency>
+    <dependency>
+      <groupId>io.vavr</groupId>
+      <artifactId>vavr</artifactId>
+    </dependency>
+    <dependency>
+      <groupId>com.nimbusds</groupId>
+      <artifactId>nimbus-jose-jwt</artifactId>
+    </dependency>
+  </dependencies>
+  <build>
+    <plugins>
+      <plugin>
+        <groupId>org.jboss.jandex</groupId>
+        <artifactId>jandex-maven-plugin</artifactId>
+      </plugin>
+    </plugins>
+  </build>
+</project>

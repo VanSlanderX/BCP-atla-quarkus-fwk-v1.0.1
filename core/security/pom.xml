@@ -30,11 +30,11 @@
 <!--      <artifactId>web-server</artifactId>-->
 <!--      <scope>test</scope>-->
 <!--    </dependency>-->
-<!--    <dependency>-->
-<!--      <groupId>com.bcp.atla.fwk</groupId>-->
-<!--      <artifactId>test</artifactId>-->
-<!--      <scope>test</scope>-->
-<!--    </dependency>-->
+    <dependency>
+      <groupId>com.bcp.atla.fwk</groupId>
+      <artifactId>test</artifactId>
+      <scope>test</scope>
+    </dependency>
     <dependency>
       <groupId>org.apache.commons</groupId>
       <artifactId>commons-lang3</artifactId>

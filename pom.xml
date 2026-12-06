@@ -11,7 +11,7 @@
     <module>bom</module>
     <module>services-parent</module>
     <module>core</module>
-
+    <module>extensions</module>
   </modules>
   <properties>
     <maven.compiler.release>${java.version}</maven.compiler.release>

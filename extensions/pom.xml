@@ -11,12 +11,12 @@
   <version>1.0.1</version>
   <packaging>pom</packaging>
   <name>extensions</name>
+  <modules>
+    <module>test</module>
 
 
 
-
-
-
+  </modules>
   <dependencyManagement>
     <dependencies>
       <dependency>

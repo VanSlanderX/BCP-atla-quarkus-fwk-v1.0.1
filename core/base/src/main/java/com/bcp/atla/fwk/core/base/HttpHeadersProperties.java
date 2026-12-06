@@ -2,6 +2,7 @@ package com.bcp.atla.fwk.core.base;
 
 import io.quarkus.runtime.annotations.StaticInitSafe;
 import io.smallrye.config.ConfigMapping;
+import io.smallrye.config.WithDefault;
 import java.util.Collection;
 import java.util.Collections;
 import java.util.List;
@@ -35,4 +36,11 @@ public interface HttpHeadersProperties {
                         .flatMap(Collection::stream)
                         .collect(Collectors.toSet()));
     }
+  
+  public static interface  HeaderProperty {
+    String name();
+    
+    @WithDefault("false")
+    Boolean required();
+  }
 }

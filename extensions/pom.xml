@@ -13,7 +13,7 @@
   <name>extensions</name>
   <modules>
     <module>test</module>
-
+    <module>web-client</module>
 
 
   </modules>

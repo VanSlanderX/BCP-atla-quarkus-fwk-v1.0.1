@@ -25,11 +25,11 @@
       <groupId>com.bcp.atla.fwk</groupId>
       <artifactId>error</artifactId>     <!--BORRAR--><version>1.0.1</version><!--BORRAR-->
     </dependency>
-<!--    <dependency>-->
-<!--      <groupId>com.bcp.atla.fwk</groupId>-->
-<!--      <artifactId>web-server</artifactId>-->
-<!--      <scope>test</scope>-->
-<!--    </dependency>-->
+    <dependency>
+      <groupId>com.bcp.atla.fwk</groupId>
+      <artifactId>web-server</artifactId>     <!--BORRAR--><version>1.0.1</version><!--BORRAR-->
+      <scope>test</scope>
+    </dependency>
     <dependency>
       <groupId>com.bcp.atla.fwk</groupId>
       <artifactId>test</artifactId>

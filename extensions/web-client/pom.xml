@@ -17,7 +17,7 @@
     </dependency>
     <dependency>
       <groupId>com.bcp.atla.fwk</groupId>
-      <artifactId>error</artifactId>     <!--BORRAR--><version>1.0.1</version><!--BORRAR-->
+      <artifactId>web-server</artifactId>     <!--BORRAR--><version>1.0.1</version><!--BORRAR-->
       <scope>provided</scope>
     </dependency>
     <dependency>

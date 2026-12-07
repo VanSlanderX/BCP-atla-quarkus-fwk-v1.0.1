@@ -14,7 +14,7 @@
   <modules>
     <module>test</module>
     <module>web-client</module>
-
+    <module>web-filter</module>
 
   </modules>
   <dependencyManagement>

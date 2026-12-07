@@ -13,7 +13,7 @@ import java.util.stream.Stream;
 
 @StaticInitSafe
 @ConfigMapping(prefix = "atla.quarkus.http.header")
-public interface HttpHeadersProperties {
+public interface HttpHeaderProperties {
   
   List<HeaderProperty> defaults();
   List<HeaderProperty> additionals();
